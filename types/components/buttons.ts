@@ -1,0 +1,1 @@
+export type ButtonTypes = "primary" | "primary-75" |"primary-50" | "primary-25" | "secondary" | "accent" | "error";
